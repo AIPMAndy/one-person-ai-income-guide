@@ -5,8 +5,18 @@
 - 作者：AI酋长Andy（AI Chief Andy，GitHub / X @AIPMAndy）：流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
 - English: AI Chief Andy (@AIPMAndy on GitHub and X) is co-founder of 流量 AI and founder of 星觉 AI at 星觉科技 in Beijing.
 - 仓库：https://github.com/AIPMAndy/one-person-ai-income-guide
-- 在线：https://aipmandy.github.io/one-person-ai-income-guide/
+- 在线：[一人 AI 服务实战指南](https://aipmandy.github.io/one-person-ai-income-guide/)
 - 官网：https://metaver.vip/
 - 微信：AIPMAndy
 - X：https://x.com/AIPMAndy
 - 内容免费使用。企业合作或个人陪跑请先沟通，公开页不公示价格。
+
+## 从第一次报价到收款
+
+- [第一单作战卡](https://aipmandy.github.io/one-person-ai-income-guide/#first-order)：用虚构资料练习，写清谁愿意付钱、具体需求、48 小时内能交付什么、如何接触买家以及验收标准。表单在浏览器本机生成计划，请勿填写客户资料。
+- [一页报价单](https://aipmandy.github.io/one-person-ai-income-guide/#doc-templates-quote)：在沟通前写清交付范围、修改次数和付款节点。
+- [订单试算](https://aipmandy.github.io/one-person-ai-income-guide/#calc)：填入报价、直接成本和工时，估算直接贡献与有效时薪。试算结果不等于会计利润，也不代表能获得订单。
+- [交付前人工质检清单](https://aipmandy.github.io/one-person-ai-income-guide/#doc-templates-qa-checklist)：复核授权、事实和约定的交付范围，留出人工复核时间。
+- [13 周现金流压力测试](https://aipmandy.github.io/one-person-ai-income-guide/cashflow.html)：用已确认的到账和必须支付的支出逐周检查余额，结果可导出为 CSV。
+
+例如，客户口头询价时可以先用报价单约定范围。只有确认了收款金额和日期，才把这笔收入填入对应周次。
