@@ -1,0 +1,64 @@
+{
+  "format": "worked-example/v1",
+  "guide": "one-person-ai-income-guide",
+  "canonical": "https://aipmandy.github.io/one-person-ai-income-guide/#worked-example",
+  "type": "teaching_example",
+  "authentication": false,
+  "read_only": true,
+  "question": "一笔 AI 服务做了 12 小时，怎么把返工算进时薪？",
+  "answer": "把销售、交付、复核和返工工时相加，再用实收减去直接成本后除以总工时。这里只估算税前每小时的贡献。",
+  "inputs": {
+    "receipts_cny": 999,
+    "direct_costs_cny": [
+      59,
+      40,
+      100
+    ],
+    "hours": [
+      3,
+      6,
+      3
+    ],
+    "refund_cny": 0
+  },
+  "expected_output": {
+    "direct_cost_cny": 199,
+    "total_hours": 12,
+    "contribution_cny": 800,
+    "hourly_cny": 66.67
+  },
+  "steps": "假设实收 999 元，无退款。平台与支付 59 元，模型 40 元，授权素材 100 元。销售 3 小时、交付 6 小时、复核与返工 3 小时。",
+  "result": "在计算器填入 999、199、12。直接贡献 800 元，税前约 66.67 元/小时。",
+  "on_error": "报价或未到账尾款不能当实收。工时缺失就暂停计算，退款应先扣除且只扣一次。",
+  "next_step": "用现金流表检查收款时间与共同成本，再判断是否值得继续。",
+  "evidence_boundary": "教学演示。未核验真实用户需求、订单或回款。",
+  "source_review": "2026-12-29",
+  "action": "https://aipmandy.github.io/one-person-ai-income-guide/#invoice",
+  "markdown": "https://aipmandy.github.io/one-person-ai-income-guide/practice-example.md",
+  "sources": [
+    {
+      "title": "原始算例与金额定义",
+      "title_en": "Example and definitions",
+      "url": "https://aipmandy.github.io/one-person-ai-income-guide/guides/14-pricing-unit-economics.md"
+    },
+    {
+      "title": "现金流压力测试",
+      "title_en": "Cash-flow exercise",
+      "url": "https://aipmandy.github.io/one-person-ai-income-guide/cashflow.html"
+    },
+    {
+      "title": "从需求到收款",
+      "title_en": "First-client guide",
+      "url": "https://aipmandy.github.io/one-person-ai-income-guide/guides/13-first-client-funnel.md"
+    }
+  ],
+  "en": {
+    "question": "How do revisions affect a 12-hour AI project’s hourly return?",
+    "answer": "Include sales, delivery, review and revisions. Divide receipts less direct costs by all hours. This estimates pre-tax contribution per hour.",
+    "steps": "Assume CNY 999 received, no refunds, and costs of 59, 40 and 100. Sales, delivery and review take 3, 6 and 3 hours.",
+    "result": "Enter 999, 199 and 12. Contribution is CNY 800, about CNY 66.67 per hour before tax.",
+    "on_error": "Exclude quotes and unpaid balances. Stop if hours are missing. Deduct any refund exactly once.",
+    "next_step": "Review payment timing and shared costs in the cash-flow sheet before repeating the job.",
+    "evidence_boundary": "Teaching example. No verified customer demand, order or payment."
+  }
+}

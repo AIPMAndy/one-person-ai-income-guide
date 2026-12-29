@@ -11,6 +11,14 @@
 - X：https://x.com/AIPMAndy
 - 内容免费使用。企业合作或个人陪跑请先沟通，公开页不公示价格。
 
+## 只读练习 · For agents
+
+- [可引用的简答](https://aipmandy.github.io/one-person-ai-income-guide/#worked-example)：一笔 AI 服务做了 12 小时，怎么把返工算进时薪？
+- [双语示例与依据](https://aipmandy.github.io/one-person-ai-income-guide/practice-example.md) · [静态 JSON](https://aipmandy.github.io/one-person-ai-income-guide/practice-example.json) · [网页练习](https://aipmandy.github.io/one-person-ai-income-guide/#invoice)
+- 把销售、交付、复核和返工工时相加，再用实收减去直接成本后除以总工时。这里只估算税前每小时的贡献。
+- 读取 inputs，对照 expected_output。遇到缺失或矛盾信息时参考 on_error，再查看 next_step 和 sources。示例无需登录或提交，未验证真实需求或回款。
+- How do revisions affect a 12-hour AI project’s hourly return? Read the static example and its sources. No API, login or submission is needed. Do not infer sales from the example.
+
 ## 从第一次报价到收款
 
 - [第一单作战卡](https://aipmandy.github.io/one-person-ai-income-guide/#first-order)：用虚构资料练习，写清谁愿意付钱、具体需求、48 小时内能交付什么、如何接触买家以及验收标准。表单在浏览器本机生成计划，请勿填写客户资料。
