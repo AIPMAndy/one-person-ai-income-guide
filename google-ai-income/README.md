@@ -6,7 +6,7 @@
 **完整 PDF：** [下载离线电子书](pdf/google-ai-income-handbook.pdf)  
 **源码位置：** https://github.com/AIPMAndy/one-person-ai-income-guide/tree/main/google-ai-income
 
-**作者：** AI 酋长 Andy / 星觉科技  
+**作者：** AI酋长Andy / 星觉科技  
 **微信：** `AIPMAndy`（可在网站首页、内容、页脚一键复制）  
 **个人官网：** https://metaver.vip/  
 **企业官网：** https://www.a6no1.cn/  

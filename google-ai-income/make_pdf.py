@@ -47,7 +47,7 @@ def box(label,text,bg):
 
 class HandbookDoc(BaseDocTemplate):
  def __init__(self,path):
-  super().__init__(str(path),pagesize=A4,rightMargin=MARGIN_X,leftMargin=MARGIN_X,topMargin=MARGIN_TOP,bottomMargin=MARGIN_BOTTOM,title='Google AI 赚钱保姆级实战攻略',author='AI 酋长 Andy / 星觉科技',subject='Google AI 商业实操与风险核验')
+  super().__init__(str(path),pagesize=A4,rightMargin=MARGIN_X,leftMargin=MARGIN_X,topMargin=MARGIN_TOP,bottomMargin=MARGIN_BOTTOM,title='Google AI 赚钱保姆级实战攻略',author='AI酋长Andy / 星觉科技',subject='Google AI 商业实操与风险核验')
   frame=Frame(MARGIN_X,MARGIN_BOTTOM,W-2*MARGIN_X,H-MARGIN_TOP-MARGIN_BOTTOM,leftPadding=0,rightPadding=0,topPadding=0,bottomPadding=0,id='main')
   self.addPageTemplates(PageTemplate(id='main',frames=frame,onPage=self.draw_page))
  def draw_page(self,canv,doc):
@@ -56,7 +56,7 @@ class HandbookDoc(BaseDocTemplate):
    canv.setStrokeColor(C['line']);canv.line(MARGIN_X,H-13*mm,W-MARGIN_X,H-13*mm)
    canv.setFillColor(C['sub']);canv.drawString(MARGIN_X,H-10.5*mm,'GOOGLE AI INCOME HANDBOOK / FREE EDITION')
   canv.setStrokeColor(C['line']);canv.line(MARGIN_X,14*mm,W-MARGIN_X,14*mm)
-  canv.setFillColor(C['sub']);canv.drawString(MARGIN_X,9*mm,'AI 酋长 Andy / 微信 AIPMAndy / metaver.vip / a6no1.cn')
+  canv.setFillColor(C['sub']);canv.drawString(MARGIN_X,9*mm,'AI酋长Andy / 微信 AIPMAndy / metaver.vip / a6no1.cn')
   canv.drawRightString(W-MARGIN_X,9*mm,str(doc.page));canv.restoreState()
  def afterFlowable(self,flowable):
   if isinstance(flowable,Paragraph) and flowable.style.name=='ChTitle':
@@ -68,7 +68,7 @@ def build():
  d=json.loads((ROOT/'content.json').read_text(encoding='utf-8'))
  path=ROOT/'pdf/google-ai-income-handbook.pdf'
  story=[]
- story += [Spacer(1,48*mm),P('AI CHIEF ANDY  /  FREE · OPEN SOURCE  /  2026.11','coverTop'),P('Google AI 赚钱\n保姆级实战攻略','cover'),P('从真实需求到可验收交付\n8 条业务路线 · 22 章 · 16 套 Prompt · 30 天计划','subtitle'),Spacer(1,13*mm),HRFlowable(width='90%',thickness=4,color=C['mint']),Spacer(1,14*mm),P('AI 酋长 Andy / 星觉科技','subhead'),P('微信：AIPMAndy ｜ 个人官网：https://metaver.vip/','body'),P('公司官网：https://www.a6no1.cn/ ｜ 教程免费开放','body'),Spacer(1,20*mm),P('本书不是 Google 官方材料，不包含任何收入保证。所有金额属于读者自行输入的经营假设；商业收入仅以实际到账、真实交付与成本核算为准。官方产品、价格、额度和适用规则请在使用前核验。','foot'),PageBreak()]
+ story += [Spacer(1,48*mm),P('AI CHIEF ANDY  /  FREE · OPEN SOURCE  /  2026.11','coverTop'),P('Google AI 赚钱\n保姆级实战攻略','cover'),P('从真实需求到可验收交付\n8 条业务路线 · 22 章 · 16 套 Prompt · 30 天计划','subtitle'),Spacer(1,13*mm),HRFlowable(width='90%',thickness=4,color=C['mint']),Spacer(1,14*mm),P('AI酋长Andy / 星觉科技','subhead'),P('微信：AIPMAndy ｜ 个人官网：https://metaver.vip/','body'),P('公司官网：https://www.a6no1.cn/ ｜ 教程免费开放','body'),Spacer(1,20*mm),P('本书不是 Google 官方材料，不包含任何收入保证。所有金额属于读者自行输入的经营假设；商业收入仅以实际到账、真实交付与成本核算为准。官方产品、价格、额度和适用规则请在使用前核验。','foot'),PageBreak()]
  story += [P('目录 / CONTENTS','tocHead'),P('先找一个真的愿意付钱的人；再用 AI 把交付成本降下来。','body'),Spacer(1,6*mm)]
  toc=TableOfContents();toc.levelStyles=[styles['toc']];story.append(toc);story.append(PageBreak())
  for c in d['chapters']:
@@ -88,7 +88,7 @@ def build():
  story.append(PageBreak());p=P('附录 C  官方来源与核查台账','section');p._bookmark='appendix_sources';story.append(p)
  for i,x in enumerate(d['sources'],1):
   story += [P(str(i)+'. '+x['title'],'subhead'),P(x['url'],'foot'),P(x['note'],'foot')]
- story.append(PageBreak());story += [Spacer(1,43*mm),P('教程免费。\n需要落地支持，再来找我。','cover'),P('AI 酋长 Andy / 星觉科技','subhead'),P('个人微信：AIPMAndy','body'),P('个人官网：https://metaver.vip/','body'),P('公司官网：https://www.a6no1.cn/','body'),P('服务与陪跑：https://metaver.vip/services','body'),Spacer(1,12*mm),box('再强调一次','本书所有教程、Prompt 和模板均免费使用。添加微信或购买咨询并非阅读前提。部分生成内容需人工核实授权、平台规则和经营利润，不能保证任何人的收入。',C['light'])]
+ story.append(PageBreak());story += [Spacer(1,43*mm),P('教程免费。\n需要落地支持，再来找我。','cover'),P('AI酋长Andy / 星觉科技','subhead'),P('个人微信：AIPMAndy','body'),P('个人官网：https://metaver.vip/','body'),P('公司官网：https://www.a6no1.cn/','body'),P('服务与陪跑：https://metaver.vip/services','body'),Spacer(1,12*mm),box('再强调一次','本书所有教程、Prompt 和模板均免费使用。添加微信或购买咨询并非阅读前提。部分生成内容需人工核实授权、平台规则和经营利润，不能保证任何人的收入。',C['light'])]
  doc=HandbookDoc(path);doc.multiBuild(story)
  print(path,path.stat().st_size)
  return path

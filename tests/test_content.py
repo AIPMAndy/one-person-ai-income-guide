@@ -53,7 +53,7 @@ class ProjectIntegrityTests(unittest.TestCase):
     def test_offline_site_has_no_external_dependencies(self):
         index=(ROOT/'index.html').read_text(encoding='utf-8')
         self.assertIn('一个人，一台电脑',index)
-        self.assertIn('AI 酋长 Andy',index)
+        self.assertIn('AI酋长Andy',index)
         self.assertIn('doc-playbooks-05-workflow-automation',index)
         self.assertNotRegex(index,r'<script[^>]+src=')
         self.assertNotRegex(index,r'<link[^>]+(?:stylesheet|preconnect)')

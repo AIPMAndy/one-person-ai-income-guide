@@ -5,7 +5,7 @@ class AppleBrandTests(unittest.TestCase):
     def test_contacts_are_visible_and_consistent(self):
         for path in ("assets/site-template.html", "index.html"):
             src = (ROOT / path).read_text(encoding="utf-8")
-            for token in ("https://metaver.vip/", "https://metaver.vip/services", "AIPMAndy", "AI 酋长 Andy", 'id="contact"', 'class="floating-contact"', "data-copy-wechat", "navigator.clipboard", "document.execCommand", 'id="copyToast"'):
+            for token in ("https://metaver.vip/", "https://metaver.vip/services", "AIPMAndy", "AI酋长Andy", 'id="contact"', 'class="floating-contact"', "data-copy-wechat", "navigator.clipboard", "document.execCommand", 'id="copyToast"'):
                 with self.subTest(path=path, token=token):
                     self.assertIn(token, src)
             self.assertGreaterEqual(src.count("data-copy-wechat"), 5)

@@ -100,10 +100,10 @@ for day in range(1,31):
  elif day<=25: phase='报价';action=f'核对第 {day-20} 轮客户问题、报价边界或采购条件';proof='报价/拒绝原因'
  else: phase='复盘';action=['完成已签试单交付或记录零单结果','核对客户验收与返工','核算实收、退款、工时与成本','检查复购与转介绍可能性','写出下一轮保留/修改/停止决策'][day-26];proof='结项复盘'
  PLAN.append({'day':day,'phase':phase,'action':action,'proof':proof})
-DATA={'meta':{'title':'Google AI 赚钱保姆级实战攻略','subtitle':'从 0 到可验收交付｜8 条路径 · 22 章 · 16 套 Prompt · 30 天计划','updated':'2026-11-23','author':'AI 酋长 Andy / 星觉科技','wechat':'AIPMAndy','personal':'https://metaver.vip/','company':'https://www.a6no1.cn/','service':'https://metaver.vip/services','github':'https://github.com/AIPMAndy/one-person-ai-income-guide/tree/main/google-ai-income','url':PAGES_URL},'routes':ROUTES,'chapters':CHAPTERS,'prompts':[{'id':i+1,'category':p[0],'title':p[1],'body':p[2]} for i,p in enumerate(PROMPTS)],'plan':PLAN,'sources':SOURCES}
+DATA={'meta':{'title':'Google AI 赚钱保姆级实战攻略','subtitle':'从 0 到可验收交付｜8 条路径 · 22 章 · 16 套 Prompt · 30 天计划','updated':'2026-11-23','author':'AI酋长Andy / 星觉科技','wechat':'AIPMAndy','personal':'https://metaver.vip/','company':'https://www.a6no1.cn/','service':'https://metaver.vip/services','github':'https://github.com/AIPMAndy/one-person-ai-income-guide/tree/main/google-ai-income','url':PAGES_URL},'routes':ROUTES,'chapters':CHAPTERS,'prompts':[{'id':i+1,'category':p[0],'title':p[1],'body':p[2]} for i,p in enumerate(PROMPTS)],'plan':PLAN,'sources':SOURCES}
 (ROOT/'assets/data.js').write_text('window.GOOGLE_AI_HANDBOOK = '+json.dumps(DATA,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf-8')
 (ROOT/'content.json').write_text(json.dumps(DATA,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-md=['# Google AI 赚钱保姆级实战攻略','', '> 2026-11-23 修订｜AI 酋长 Andy / 星觉科技｜微信 AIPMAndy｜教程免费｜非 Google 官方','', '核心路径：找到真实买家 → 验证痛点 → 48h 样稿 → 报价/小额试单 → 人工审查/交付验收 → 真实现金流/复购。**30 天不承诺收入**。','']
+md=['# Google AI 赚钱保姆级实战攻略','', '> 2026-11-23 修订｜AI酋长Andy / 星觉科技｜微信 AIPMAndy｜教程免费｜非 Google 官方','', '核心路径：找到真实买家 → 验证痛点 → 48h 样稿 → 报价/小额试单 → 人工审查/交付验收 → 真实现金流/复购。**30 天不承诺收入**。','']
 for chp in CHAPTERS:
  md.extend([f"## {chp['id']} {chp['title']}","",chp['lead'],"",f"**工具：** {chp['tools'] or '已有可用工具即可'}","",'**照着做**'])
  for i,s in enumerate(chp['steps'],1):md.append(f'{i}. {s}')
