@@ -20,7 +20,7 @@
 **199 页 · A5 手机阅读版 · 可点击目录 · 1.28 MB**  
 整理日期：2026-11-13。包含完整实操正文、案例、模板与原始来源；平台规则与价格沿用原资料的核查日期。
 
-**作者与服务（广告）**：AI 酋长 Andy · 个人微信 **AIPMAndy** · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)。免费教程可直接使用，咨询与合作自愿选择。
+**作者与服务（广告）**：AI酋长Andy · 个人微信 **AIPMAndy** · [个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)。免费教程可直接使用，咨询与合作自愿选择。
 <!-- andy-pdf-edition:end -->
 
 ## 13 周现金流压力测试（免费离线工具）
@@ -53,7 +53,7 @@
 
 **这是什么？**一个人一台电脑靠 AI 赚钱保姆级攻略：验证需求、第一笔收款、交付与复购，附 30 天计划｜One-person AI income guide
 
-**包含什么？**主要模块：精美 PDF 电子书、13 周现金流压力测试（免费离线工具）、关于作者与咨询｜AI 酋长 Andy、先选入口：你现在处在哪一关？、第一单作战卡：学完就动手、一、项目到底教哪七条赚钱路径？。
+**包含什么？**主要模块：精美 PDF 电子书、13 周现金流压力测试（免费离线工具）、关于作者与咨询｜AI酋长Andy、先选入口：你现在处在哪一关？、第一单作战卡：学完就动手、一、项目到底教哪七条赚钱路径？。
 
 **要花钱吗？**按 代码 MIT / 内容 CC BY 4.0 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
 
@@ -62,7 +62,7 @@
 <!-- andy-geo:end -->
 
 
-## 关于作者与咨询｜AI 酋长 Andy
+## 关于作者与咨询｜AI酋长Andy
 
 **个人官网：[metaver.vip](https://metaver.vip/)** · **服务与陪跑：[metaver.vip/services](https://metaver.vip/services)** · **微信：AIPMAndy**
 
@@ -179,14 +179,14 @@ python3 -m unittest discover -s tests -v
 **个人官网：[metaver.vip](https://metaver.vip/)** · **服务页：[metaver.vip/services](https://metaver.vip/services)** · **微信：AIPMAndy**。详细红队审核见 [Apple 风品牌与转化专项复审](audit/APPLE-BRAND-REVIEW-2026-10-22.md)。
 
 
-**AI 酋长 Andy**｜微信 **AIPMAndy**｜[作者网站](https://metaver.vip/)。教程、Prompt、SOP、模板不设付费门槛。若你要做个性化**求职/转型**、**AI 服务接单诊断**、**AI 自动化交付或个人 IP 获客**，可以自愿预约沟通；具体范围、可接受案例、价格和付款条件须事先确认，不保证收入或求职结果。
+**AI酋长Andy**｜微信 **AIPMAndy**｜[作者网站](https://metaver.vip/)。教程、Prompt、SOP、模板不设付费门槛。若你要做个性化**求职/转型**、**AI 服务接单诊断**、**AI 自动化交付或个人 IP 获客**，可以自愿预约沟通；具体范围、可接受案例、价格和付款条件须事先确认，不保证收入或求职结果。
 
 **授权**：文档原创内容采用 [CC BY 4.0](LICENSE-CONTENT.md)，代码 [MIT](LICENSE)；第三方研究或政策只链接引用，不改变原权属。虚构示例逐篇显著标识；真人故事均链接其来源并注明自述/证据限制。
 
 <!-- andy-author-card:start -->
 ## 作者 / About the author
 
-**AI 酋长 Andy（AI Chief Andy，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。
+**AI酋长Andy（AI Chief Andy，GitHub/X @AIPMAndy）**：流量 AI 联合创始人、星觉 AI 创始人。
 
 可以找我聊求职咨询、AI 增长和副业陪跑，服务范围和费用先沟通确认。
 
