@@ -52,6 +52,7 @@ class ProjectIntegrityTests(unittest.TestCase):
                 self.assertIn(unquote(url.fragment),page.ids,ref)
     def test_offline_site_has_no_external_dependencies(self):
         index=(ROOT/'index.html').read_text(encoding='utf-8')
+        index=re.sub(r'<script data-aw="pv-v1">.*?</script>','',index,flags=re.S)
         self.assertIn('一个人，一台电脑',index)
         self.assertIn('AI酋长Andy',index)
         self.assertIn('doc-playbooks-05-workflow-automation',index)

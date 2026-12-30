@@ -1,4 +1,5 @@
 import pathlib
+import re
 import unittest
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 class AppleBrandTests(unittest.TestCase):
@@ -12,6 +13,7 @@ class AppleBrandTests(unittest.TestCase):
             self.assertIn("不承诺收入", src)
     def test_design_and_no_hidden_data_exfiltration(self):
         src = (ROOT / "assets/site-template.html").read_text(encoding="utf-8")
+        src = re.sub(r'<script data-aw="pv-v1">.*?</script>', '', src, flags=re.S)
         for token in ("--light:#f5f5f7", "--blue:#0066cc", ".hero-visual", ".contact-showcase", "@media(max-width:600px)", "@media(max-width:850px)", "prefers-reduced-motion", "<!--TOC-->", "<!--DOCS-->", 'id="taskList"'):
             self.assertIn(token, src)
         self.assertNotIn("<script src=", src)

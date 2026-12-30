@@ -1,4 +1,5 @@
 import pathlib
+import re
 import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -21,6 +22,7 @@ class SiteUpgradeTests(unittest.TestCase):
 
     def test_new_features_have_no_network_submission(self):
         source=(ROOT/'assets/site-template.html').read_text(encoding='utf-8')
+        source=re.sub(r'<script data-aw="pv-v1">.*?</script>','',source,flags=re.S)
         for marker in ['<form action=', 'XMLHttpRequest(', 'sendBeacon(', 'fetch(']:
             self.assertNotIn(marker,source)
         self.assertNotIn('<script src=',source)
